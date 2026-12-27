@@ -9,7 +9,7 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 ## Getting Started
 
-1. From the repository root, install the application dependencies:
+1. From the repository root, install the application and test dependencies:
 
    ```
    pip install -r requirements.txt
@@ -28,10 +28,10 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 ## Running Tests
 
-From the repository root, install the development dependencies and run the backend tests:
+From the repository root, install the dependencies and run the backend tests:
 
 ```
-pip install -r requirements-dev.txt
+pip install -r requirements.txt
 pytest
 ```
 
